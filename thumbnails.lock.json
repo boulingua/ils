@@ -1,13 +1,13 @@
 {
   "static/downloads/a1/unit01_das-gruene-abzeichen_exam-teacher.pdf": {
-    "pdf_sha256": "2cf5d861dff0c0267cfbb5a433d0cb2582f5b580a7b3246b5049a2638eda7e40",
-    "png_sha256": "3c29243402f6b814a4568bfeb95ba3fe6041a47e2ac36dd7249a23f68bd4b80a",
+    "pdf_sha256": "d55c352ea6c6f91655072495df56967f1fe120476f585ec8a5fca63f9ffc4865",
+    "png_sha256": "f66afe30e01ca1f800cf5d22af333caea8433fb2d8360dda52ca8b8a5ad42918",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit01_das-gruene-abzeichen_exam.pdf": {
-    "pdf_sha256": "d0e2a6c29cfdd7b1dee3d9d899971e5b37098138c7966a43a22c4aeec12897fe",
-    "png_sha256": "95e16813fba8236097b485e9e595b2d61e1cf401db30b52a8d65bb1f67f466ab",
+    "pdf_sha256": "f9a2bafd16b2dd0a1d4ce784afbdc1f35f574954ab0a6aff637a0c040140a14c",
+    "png_sha256": "89a56264dab1ddb9ab43dac7f993142c77f93388f7bb962f64fee568d3715f30",
     "standard": "1000px",
     "width": 1000
   },
@@ -228,14 +228,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit05_zwei-teller-fuer-das-mittagessen_exam-teacher.pdf": {
-    "pdf_sha256": "c93a9febdd29bab510cd68e57c7afa5329743414bee55605fa6d3154dce446b8",
-    "png_sha256": "f68f974e5c977d2404a539a68be13fe9983436162109e5c17891101c8494dc12",
+    "pdf_sha256": "832d036444af0bc89216bac6a77d184c8eee34d5a423da9570c2417dd2a1b32b",
+    "png_sha256": "7ba6c5b45d4f7565293b3b911a5e6cd3d40a8eb94d3b045368194f12f767a27a",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit05_zwei-teller-fuer-das-mittagessen_exam.pdf": {
-    "pdf_sha256": "da452938fc9a16d70350fade6ad3adf41feee43e6c27e84559eed55e6dd9ddd1",
-    "png_sha256": "9e01ba0ca74dd415efd9ac5357a8999b8af8eef26dd579809a549ea5be94b91e",
+    "pdf_sha256": "e6624671d21dbab21d5d6a2adc1f3fba75e8f63d1de4dce830aeab6110675096",
+    "png_sha256": "c3bf6317cedcc2e755e0ffe91f3c86c1ee3f8a240c006fdefced249638170c6c",
     "standard": "1000px",
     "width": 1000
   },
@@ -468,14 +468,14 @@
     "width": 1000
   },
   "static/downloads/a1/unit10_regen-am-markttag_exam-teacher.pdf": {
-    "pdf_sha256": "5be9f8224d647bf2c191eee7eae01f49f1e6289c0728d59256971518fc55cb3f",
-    "png_sha256": "812b59811966d88b9c6b641ba7d135be55c5ef0a62ff0363673ff6daddc5b8a0",
+    "pdf_sha256": "b2b3945317a149e7f22d05b55089b6fe00f8fccc9d9e272bc5a695ed86370de9",
+    "png_sha256": "531843274abdd77a1aeeb9b4ba8b1d17ae3b1f4f5d2c970d4514d3b77ffd352c",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/a1/unit10_regen-am-markttag_exam.pdf": {
-    "pdf_sha256": "ddee9c67918b9ef3c2b6bf9a61e522d7474ef68ac62b66df553c3fe452de7d6f",
-    "png_sha256": "f233f51010096965058ef2dde4a8e8c1547d913c545046df561f0a90d73cf5dc",
+    "pdf_sha256": "522b142d01dc31e5e43b05c227c1a6154129690b0835a3d69626de3dbe00d449",
+    "png_sha256": "2de38484b2f19c8878d0723aae4ac1031f0e2dcfa802777239e64ca47ce10fff",
     "standard": "1000px",
     "width": 1000
   },
@@ -2892,13 +2892,13 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit03-ein-zimmer-fuer-jo.pdf": {
-    "pdf_sha256": "0d3b947cbef7ec289c73d0503f7ef766142a6947ef45b3d0621b105a02898743",
+    "pdf_sha256": "78e0f6c2ff6b1c52da614ddebedecb2e3aec4f49129a26263d898676da248ba9",
     "png_sha256": "b4ca399ced28eae99c70519b4ca13c38d9103c4fc646bbba01850015eab430d2",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit04-bevor-der-erste-bus-kommt.pdf": {
-    "pdf_sha256": "44ce2e53df134ba51d1f08a0a0dbbfb8712464625f8895f12de056424dc0bc15",
+    "pdf_sha256": "f46b2340474789ac07c5712833ac6a5a28004e13b7d12f513c840fc911326cf3",
     "png_sha256": "37ef329d7230630098741e881b376bdd60021ed4df8786b820c6b78f33bf988e",
     "standard": "1000px",
     "width": 1000
@@ -2940,13 +2940,13 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit11-ein-kuchen-fuer-zehn.pdf": {
-    "pdf_sha256": "ceaeb205d519d0f835378703ae22f0c7458f27eb6c57bc3a160633e3dffd58d5",
+    "pdf_sha256": "ccfb9a2cebc36ce34d5d557b61b3926db3b1389707d42a1d06fa28fc8b64a050",
     "png_sha256": "cdcaf911ba5732084a81429b971f89c9705e542980283cc1e965bec29477f9d4",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/kurs-a1_unit12-treffpunkt-gleis-zwei.pdf": {
-    "pdf_sha256": "99864ece6a75f8c4da242f4ea7ac86007f449a8c052f8d11d7da11cd8f124b98",
+    "pdf_sha256": "609f01de58efd7c314bed758ba7c4913b311dd9f1371d6a57ea5f8d9d64fd6fc",
     "png_sha256": "cadf4d69bc676e2baa560991ab394a4dfb75d6cc3e73845a23196a39326f673d",
     "standard": "1000px",
     "width": 1000
@@ -4344,26 +4344,26 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit03-ein-zimmer-fuer-jo-teacher.pdf": {
-    "pdf_sha256": "0ef5ce1263d0e096e4239083a518d599d2e5b1cdf64f512453042b5abccf5932",
-    "png_sha256": "e1e9b74d296a4d73fe27ca59b57239e58205d38b16d702412e01de4249b18835",
+    "pdf_sha256": "5537200b93196aac08443dedf21f84b78ac97cbc08d47e4af4d56c5f9e7019c0",
+    "png_sha256": "d5219e2afb40f27ba30c96aea46fe454561212b5337f1aa06fc9c0ba5a8d8429",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit03-ein-zimmer-fuer-jo.pdf": {
-    "pdf_sha256": "0136780eba1fcbac06d654f1e0f80e28f5007eb4d54b6b2c1dd4c65e101e2916",
-    "png_sha256": "405d10305e664189ddfebeb7445ed65600258cee9f8e24c018610dc911ea1e5e",
+    "pdf_sha256": "1f0844a61ddf042706e2c2d5f7e138803d7f7d30c1877c304881eb89284591cd",
+    "png_sha256": "8db0a81547c96f411548635cfa0171fee70f80c202cf0203285c94b9df7d2e82",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit04-bevor-der-erste-bus-kommt-teacher.pdf": {
-    "pdf_sha256": "dee7382cb06411f3c6f956158c547e0e269eccbe43e0f0b68b1ef7a9fc28bbdc",
-    "png_sha256": "6af57e2fa5d5575d285b28ee4a44cf3d4bc3349569b65c59a11b2c8959219647",
+    "pdf_sha256": "9dba95995f6dbbf1997311315531e54e5c08eb4c96df2644aac82365cc22c530",
+    "png_sha256": "1b2180e2c9e6721bdf88cadd50508285744faf23c421f749129bb8b5ef324b73",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit04-bevor-der-erste-bus-kommt.pdf": {
-    "pdf_sha256": "9cde54433353a0e0d2b18bf16b6fe43f0f13162283934c2e9eb3e87f2ea4161a",
-    "png_sha256": "27f4495425513a40fc6eb5779d340102a38dd8a3e9e0f35bafef72d666c5cbf3",
+    "pdf_sha256": "016316a5a4f5f5697186e470a06f38e55358b58bccfd7fb9d6345843aa0be2e4",
+    "png_sha256": "feeb73aa0f9bc4023dcfc718e8a2a5c0c866877e74a8d6b0edc5aeb5965bc2d4",
     "standard": "1000px",
     "width": 1000
   },
@@ -4440,26 +4440,26 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit11-ein-kuchen-fuer-zehn-teacher.pdf": {
-    "pdf_sha256": "9e2a5c1260e757732875226fc355487417642d7936a2861ec1479990f497e9cb",
-    "png_sha256": "f1587312882985e58ba4fc3153970d465f33d471e975c1ce54481a0169710d9e",
+    "pdf_sha256": "67242b22720691e198ab32b4d725aa23067ab461487809c833c5fc27338a38b3",
+    "png_sha256": "3232da8f627686049b1a4f9c6fa29f30fa8ed3f3d898b9952aa15fa06bf29bd8",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit11-ein-kuchen-fuer-zehn.pdf": {
-    "pdf_sha256": "3f0f641820cca434df3d34b3da21c2589d50f07fd82edb40301bbca184a12e71",
-    "png_sha256": "a355ae8e865d3943a03e421ac9ebe19bd8df588dcf784a0c48f80a9342566fcc",
+    "pdf_sha256": "7327e794b7b915489996c7a6bd4ba21647c0c05bad689ecd2f2cb778cedcbfe2",
+    "png_sha256": "d7e99b94ebaea27efcf27bf72405c35d7179ae19aa56d53564817e90e1da8110",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit12-treffpunkt-gleis-zwei-teacher.pdf": {
-    "pdf_sha256": "38985ffeec3c8f5ab4ccee60aef3179677510b335dc79352f62da0572435147e",
-    "png_sha256": "f5034cfe75ee18c5567e817b019586b853f27790991e59e13418ad0e5ee7bf3c",
+    "pdf_sha256": "5f74cc8b548757c169cf52f3a94c3200baf735f8395a8d773a6e6f99f7c6151a",
+    "png_sha256": "bb5abdcfda4f859cc266bb1f1ed3c1c1358b4cc28b0361d7d65ed5de0765e74f",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-a1_unit12-treffpunkt-gleis-zwei.pdf": {
-    "pdf_sha256": "5d4ba53e3db6effb4f455a2bf1ebefa7d84e5964e1be7ace4357660f1ac96ca9",
-    "png_sha256": "18a74aac55b429148c81ae514c9a26159944c0d210affcafc661f8b5e7ffcd6a",
+    "pdf_sha256": "18ac0a68dc0ff559873a8d09965e41e2baf845a5555d2a3aa1767ea100b8bd3f",
+    "png_sha256": "b9f36df4dc56986f998dba8dee0024134d6b5b6f780845c0ccc4e2430064a6f7",
     "standard": "1000px",
     "width": 1000
   },

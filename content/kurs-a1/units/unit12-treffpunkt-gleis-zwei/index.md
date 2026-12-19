@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Zug am Bahnsteig“ auf dem Lernblatt an. Falls du ohn
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Il nostro treno parte alle dodici. Incontrami all'orologio alle undici e mezza. Aspetta! L'orologio è andato. Incontrami vicino alla biglietteria sulla piattaforma due. Ho i nostri biglietti e una mappa.
+Il nostro treno parte alle dodici. Vediamoci sotto l’orologio alle undici e mezza. Aspetta! L’orologio non c’è più. Vediamoci vicino alla biglietteria sul secondo binario. Ho i nostri biglietti e una mappa.
 {{< /tl >}}
 
 Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Einträge zusammengehören. Schreibe ein Wort aus dem Text neben den Pfeil.
@@ -75,7 +75,7 @@ Zeichne zwei Spalten für Personen und Dinge. Setze einen Pfeil, wenn zwei Eintr
 **Aus dem Text**
 
 {{< tl block >}}
-Il · undici · biglietteria · mappa
+Il · undici · alla · mappa
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Il nostro treno parte alle dodici. Incontrami all'orologio alle undici e mezza. Aspetta! L'orologio è andato. Incontrami vicino alla 〔 … 〕 sulla piattaforma due. Ho i nostri biglietti e una mappa.
+Il nostro treno parte alle dodici. Vediamoci sotto l’orologio alle 〔 … 〕 e mezza. Aspetta! L’orologio non c’è più. Vediamoci vicino alla biglietteria sul secondo binario. Ho i nostri biglietti e una mappa.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
@@ -136,7 +136,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-biglietteria
+undici
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.

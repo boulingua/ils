@@ -6380,7 +6380,7 @@
       ],
       "target": [
         "Ciao, sono Kit. Sono nuovo qui. Il mio badge è verde. Questo è Sami. È nel club d'arte. Il suo badge è giallo. Siamo al tavolo sei. Vieni a sederti con noi!",
-        "Ciao! Sono Ola. Questo è Ben. Siamo nel club del libro. La mia carta è rossa. Ben ha una carta blu. I nostri posti sono vicino alla porta, nella fila cinque."
+        "Ciao! Sono Ola. Questo è Ben. Siamo nel club del libro. La mia carta è rossa. Ben ha una carta blu. I nostri posti sono vicino alla porta, in quinta fila."
       ],
       "title": "Das grüne Abzeichen",
       "question": "Wer ist im Kunstclub? Wo kannst du dich mit Kit hinsetzen?",
@@ -6431,7 +6431,7 @@
         "Hello, Mel. There are three cups on the shelf. Your tea is in the blue box on the table. The little door by the fridge goes to the garden."
       ],
       "target": [
-        "Benvenuto, Jo! C'è un letto vicino alla finestra. Ci sono due lampade sul tavolo. La tua chiave è nel bicchiere verde. I miei libri sono sulla sedia. Metti la tua borsa sotto il letto.",
+        "Benvenuto, Jo! C'è un letto vicino alla finestra. Ci sono due lampade sulla scrivania. La tua chiave è nella tazza verde. I miei libri sono sulla sedia. Metti la tua borsa sotto il letto.",
         "Ciao, Mel. Ci sono tre tazze sullo scaffale. Il tuo tè è nella scatola blu sul tavolo. La piccola porta vicino al frigo va in giardino."
       ],
       "title": "Ein Zimmer für Jo",
@@ -6457,7 +6457,7 @@
         "I work at a café on Friday. I start at eight. I make coffee at ten. My friend comes at twelve. On Saturday the café opens at nine."
       ],
       "target": [
-        "Il mio sveglia suona alle sei. Mi alzo alle dieci di sei. Alle sei e mezza preparo il tè. Il mio autobus parte alle sette. La domenica dormo fino alle nove. Non c'è autobus la domenica.",
+        "La mia sveglia suona alle sei. Mi alzo alle sei e dieci. Alle sei e mezza preparo il tè. Il mio autobus parte alle sette. La domenica dormo fino alle nove. La domenica non ci sono autobus.",
         "Lavoro in un caffè il venerdì. Comincio alle otto. Faccio il caffè alle dieci. Il mio amico viene alle dodici. Il sabato il caffè apre alle nove."
       ],
       "title": "Bevor der erste Bus kommt",
@@ -6484,7 +6484,7 @@
       ],
       "target": [
         "Al bancone chiedo un panino al formaggio e una mela. La mia amica Flo vuole un uovo e del succo. Abbiamo due vassoi. Oggi i panini sono caldi. Posso avere anche dell'acqua, per favore?",
-        "Al nostro chiosco puoi prendere la zuppa o un panino. La zuppa viene con il pane. Il tè è gratuito con un panino. Oggi non abbiamo limonata."
+        "Al nostro furgoncino puoi prendere la zuppa o un panino. La zuppa viene servita con il pane. Il tè è gratuito con un panino. Oggi non abbiamo limonata."
       ],
       "title": "Zwei Teller für das Mittagessen",
       "question": "Wer möchte Saft? Welche Art von Sandwich bestelle ich?",
@@ -6614,7 +6614,7 @@
       ],
       "target": [
         "Fa freddo fuori. Ora piove. Mina indossa un cappello caldo e stivali. Il suo nuovo ombrello è a casa. Ho un cappotto grande, ma le mie scarpe sono bagnate. Andiamo a casa.",
-        "Il sole è fuori. La nostra squadra aspetta vicino al lago. C'è vento. Due bambini stanno facendo volare un aquilone. Abbiamo bevande fredde per tutti."
+        "C’è il sole. La nostra squadra aspetta vicino al lago. C'è vento. Due bambini stanno facendo volare un aquilone. Abbiamo bevande fredde per tutti."
       ],
       "title": "Regen am Markttag",
       "question": "Wo ist Minas Schirm? Wessen Schuhe sind nass?",
@@ -6639,7 +6639,7 @@
         "We have a picnic in the park on Sunday at two. There are six of us. Do you like strawberries? Please bring a spoon for the ice cream."
       ],
       "target": [
-        "Il compleanno di Paz è venerdì. Abbiamo una piccola festa a casa alle cinque. Verranno dieci persone. C'è una torta al limone. Ti piace il limone? Abbiamo anche banane. Porta un bicchiere, per favore.",
+        "Il compleanno di Paz è venerdì. Alle cinque facciamo una piccola festa a casa. Verranno dieci persone. C'è una torta al limone. Ti piace il limone? Abbiamo anche banane. Porta un bicchiere, per favore.",
         "Facciamo un picnic nel parco domenica alle due. Siamo in sei. Ti piacciono le fragole? Porta un cucchiaio per il gelato, per favore."
       ],
       "title": "Ein Kuchen für zehn",
@@ -6665,7 +6665,7 @@
         "The bus to the beach leaves at nine. The old stop is closed. Wait outside the library at a quarter to nine. I have a blue beach bag."
       ],
       "target": [
-        "Il nostro treno parte alle dodici. Incontrami all'orologio alle undici e mezza. Aspetta! L'orologio è andato. Incontrami vicino alla biglietteria sulla piattaforma due. Ho i nostri biglietti e una mappa.",
+        "Il nostro treno parte alle dodici. Vediamoci sotto l’orologio alle undici e mezza. Aspetta! L’orologio non c’è più. Vediamoci vicino alla biglietteria sul secondo binario. Ho i nostri biglietti e una mappa.",
         "L'autobus per la spiaggia parte alle nove. La vecchia fermata è chiusa. Aspetta fuori dalla biblioteca alle otto e quarantacinque. Ho una borsa da spiaggia blu."
       ],
       "title": "Treffpunkt Gleis zwei",

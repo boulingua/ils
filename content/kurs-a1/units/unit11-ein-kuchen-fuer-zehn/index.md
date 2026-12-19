@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Geburtstagstorte“ auf dem Lernblatt an. Falls du ohn
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Il compleanno di Paz è venerdì. Abbiamo una piccola festa a casa alle cinque. Verranno dieci persone. C'è una torta al limone. Ti piace il limone? Abbiamo anche banane. Porta un bicchiere, per favore.
+Il compleanno di Paz è venerdì. Alle cinque facciamo una piccola festa a casa. Verranno dieci persone. C'è una torta al limone. Ti piace il limone? Abbiamo anche banane. Porta un bicchiere, per favore.
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -75,7 +75,7 @@ Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden 
 **Aus dem Text**
 
 {{< tl block >}}
-Il · casa · Ti · favore
+Il · festa · Ti · favore
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Il compleanno di Paz è venerdì. Abbiamo una piccola festa a casa alle cinque. Verranno dieci persone. C'è una torta al limone. Ti piace il limone? Abbiamo anche banane. Porta un bicchiere, per 〔 … 〕.
+Il compleanno di Paz è venerdì. Alle cinque facciamo una piccola festa a casa. Verranno dieci persone. C'è una torta al limone. Ti piace il limone? Abbiamo anche banane. Porta un bicchiere, per 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
